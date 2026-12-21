@@ -37,22 +37,22 @@ Total: **75,273** lines of code across **206** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 50,538 · **Forks**: 5,198 · **Open issues**: 4,677 · **Contributors**: 171
+- **Stars**: 50,555 · **Forks**: 5,195 · **Open issues**: 4,678 · **Contributors**: 171
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 288 · **Open PRs**: 617 · **Closed issues**: 3224 · **Open issues**: 1453 · **Commits**: 13138
+- **Releases**: 93 · **Merged PRs**: 288 · **Open PRs**: 617 · **Closed issues**: 3224 · **Open issues**: 1454 · **Commits**: 13138
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 77 | 27 | 37 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 115 | 79 | 53 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 144 | 153 | 86 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 272 | 279 | 198 | 0 |
-| 360d | 2025-12-25 | 0 | 8 | 430 | 458 | 355 | 111 |
-| last720d | 2024-12-30 | 16 | 132 | 591 | 1123 | 1238 | 3268 |
+| 30d | 2026-11-21 | 0 | 0 | 72 | 27 | 37 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 113 | 75 | 54 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 143 | 151 | 86 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 272 | 278 | 195 | 0 |
+| 360d | 2025-12-26 | 0 | 8 | 429 | 455 | 355 | 111 |
+| last720d | 2024-12-31 | 16 | 132 | 590 | 1117 | 1238 | 3260 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for aider lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:31:55Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:08:31Z._
